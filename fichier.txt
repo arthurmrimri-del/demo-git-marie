@@ -8,3 +8,7 @@ ligne 3
 
 ligne 1
 
+#ligne dans le switch dans featur-b
+
+ligne 1
+
