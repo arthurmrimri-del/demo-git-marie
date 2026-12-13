@@ -102,7 +102,7 @@ $
 
 ### étape 6 : combien de parents ?
 
-Le commit de fusion a 2 parents : `80a09a0` (le dernier commit du main) et `8a00409` (le dernier commit de feature-b).
+Le commit de fusion a 2 parents : 80a09a0 (le dernier commit du main) et 8a00409 (le dernier commit de feature-b).
 
 ## étape 8 : fusion de deux commit sur la meme ligne.
 
@@ -238,8 +238,8 @@ $
 
 ### étape 10 : terminer la fusion
 
-- La commande qui termine la fusion est `git commit` (ou `git merge --continue`), après avoir enlevé les marqueurs et fait `git add fichier.txt`.
-- Si on oublie `git add`, Git refuse le commit parce que le fichier est encore noté en conflit dans l'index :
+- La commande qui termine la fusion est git commit (ou git merge --continue), après avoir enlevé les marqueurs et fait git add fichier.txt.
+- Si on oublie git add, Git refuse le commit parce que le fichier est encore noté en conflit dans l'index :
 
 ```
 error: Committing is not possible because you have unmerged files.
@@ -248,7 +248,7 @@ fatal: Exiting because of an unresolved conflict.
 
 ### étape 11 : les deux parents du commit de fusion
 
-Le commit `08aaa7c` a pour parents `aa72e9b` (main) et `30fee9f` (feature-c).
+Le commit 08aaa7c a pour parents aa72e9b (main) et 30fee9f (feature-c).
 
 ## étape 12 : learngitbranching, niveau 4 
 
