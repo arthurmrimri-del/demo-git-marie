@@ -172,3 +172,7 @@ Il fallait corriger le message avec --amend à l'étape 10, avant le premier git
 
 Issue : https://github.com/arthurmrimri-del/demo-git-marie/issues/1 (label documentation, milestone TP 05)
 Commit : https://github.com/arthurmrimri-del/demo-git-marie/commit/e27b123768007244687fd47c186bccebee705d74 (message "Ajoute le journal du TP 05, Closes #1", #1 s'affiche en lien et l'issue s'est fermée seule)
+
+L'issue #1 fermée par le commit e27b123, avec son label et son milestone :
+
+![Issue #1 fermée par le commit e27b123](issue-1-fermee.png)
